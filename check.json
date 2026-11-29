@@ -1,0 +1,14 @@
+{
+  "command": [
+    "pwsh",
+    "-NoProfile",
+    "-File",
+    "app.ps1"
+  ],
+  "expected": {
+    "content_pages": 19,
+    "signature_count": 2,
+    "sheet_count": 5,
+    "blank_pages": 1
+  }
+}
